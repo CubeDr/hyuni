@@ -28,7 +28,7 @@ Google이 파트너 앱과 사이트에서 정보를 사용하는 방식은 다�
 
 ## 인앱 결제
 
-PawNairo는 광고 제거 패스(\`com.pawnairo.remove_ads\`) 인앱 결제를 제공합니다. 모든 결제 및 구매 복원은 Apple App Store 또는 Google Play 공식 결제 시스템을 통해 처리되며, hyuni.dev는 사용자의 신용카드 번호 등 결제 수단 정보를 수집하거나 저장하지 않습니다.
+PawNairo는 광고 제거 패스(\`dev.hyuni.pawnairo.remove_ads\`) 인앱 결제를 제공합니다. 모든 결제 및 구매 복원은 Apple App Store 또는 Google Play 공식 결제 시스템을 통해 처리되며, hyuni.dev는 사용자의 신용카드 번호 등 결제 수단 정보를 수집하거나 저장하지 않습니다.
 
 ## 글로벌 랭킹
 
