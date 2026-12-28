@@ -5,7 +5,7 @@ import AppBar from '../../component/appbar/AppBar';
 const PRIVACY_MARKDOWN = `
 PawNairo(포나이로) 개인 정보 처리 방침
 
-마지막 업데이트: 2026. 12. 27.
+마지막 업데이트: 2026. 12. 28.
 
 이 개인 정보 처리 방침은 hyuni.dev가 제공하는 PawNairo(포나이로) 앱에서 정보를 처리하는 방법을 설명합니다.
 
@@ -54,7 +54,7 @@ hyuni.dev는 사용자의 로컬 게임 데이터를 외부 서버로 공유하�
 
 기기에 저장된 게임 진행 데이터는 사용자가 앱을 삭제하거나 기기 설정에서 앱 데이터를 초기화할 때까지 보관됩니다.
 
-개인정보 관련 문의 또는 삭제 요청이 있으면 spaceship00@naver.com으로 연락해 주십시오.
+개인정보 관련 문의 또는 삭제 요청이 있으면 hyuni@hyuni.dev로 연락해 주십시오.
 
 ## 아동
 
@@ -68,7 +68,7 @@ PawNairo는 만 13세 미만 아동을 대상으로 개인정보를 고의로 �
 
 hyuni.dev
 
-spaceship00@naver.com
+hyuni@hyuni.dev
 `;
 
 export default function PawNairoPrivacyPage() {
@@ -81,7 +81,7 @@ export default function PawNairoPrivacyPage() {
       <div style={{ textAlign: 'end' }}>
         hyuni.dev&nbsp;
         <br />
-        2026. 12. 27.
+        2026. 12. 28.
       </div>
     </>
   );
