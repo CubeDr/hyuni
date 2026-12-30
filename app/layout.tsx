@@ -20,6 +20,9 @@ export const metadata: Metadata = {
 - [취업과 이직을 위한 프로그래머스 문제 풀이 전략: 자바편] 집필`,
   authors: [{ name: '김현이 (Hyuni Kim)', url: 'https://hyuni.dev' }],
   creator: '김현이 (Hyuni Kim)',
+  other: {
+    'google-adsense-account': 'ca-pub-5481965077776175',
+  },
   openGraph: {
     url: 'https://www.hyuni.dev/',
     type: 'website',
@@ -36,6 +39,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5481965077776175"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className={ptMono.className}>
         <AuthProvider>
           <div className="body">
