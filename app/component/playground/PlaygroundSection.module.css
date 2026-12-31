@@ -1,0 +1,48 @@
+.Grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.Card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  border-radius: 16px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--border-color);
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+.Card:hover {
+  transform: translateY(-2px);
+  background-color: var(--color-surface-variant);
+  text-decoration: none;
+}
+
+.Head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.Icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.Title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.Desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--color-text-variant);
+}

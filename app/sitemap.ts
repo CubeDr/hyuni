@@ -3,7 +3,8 @@ import { getPosts } from '@/firebase/posts';
 import { getSeriesList } from '@/firebase/series';
 import { MetadataRoute } from 'next';
 
-const BASE_URL = 'https://hyuni.dev';
+const BASE_URL = 'https://www.hyuni.dev';
+const SITE_UPDATED_AT = Date.parse('2026-12-31T22:45:00+09:00');
 
 export const dynamic = 'force-dynamic';
 
@@ -39,8 +40,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     {
       url: BASE_URL,
       lastModified: formatDate(
-        Math.max(...posts.map((post) => post.lastUpdated ?? post.timestamp))
+        Math.max(
+          SITE_UPDATED_AT,
+          ...posts.map((post) => post.lastUpdated ?? post.timestamp)
+        )
       ),
+    },
+    {
+      url: BASE_URL + '/privacy',
+      lastModified: formatDate(SITE_UPDATED_AT),
     },
     {
       url: BASE_URL + '/posts',

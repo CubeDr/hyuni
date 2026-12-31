@@ -2,6 +2,7 @@ import Articles from "@/app/component/articles/Articles";
 import { Metadata } from 'next';
 import Intro from './component/intro/intro';
 import Modules from './component/module/modules';
+import PlaygroundSection from './component/playground/PlaygroundSection';
 import PostGrid from './posts/PostGrid';
 import Section from './Section';
 import ShortLinks from './ShortLinks';
@@ -20,6 +21,9 @@ export default function Page() {
       <ShortLinks />
       <Intro />
       <Modules />
+      <Section title='Playground' moreLink='https://playground.hyuni.dev/'>
+        <PlaygroundSection />
+      </Section>
       <Section title='Articles'>
         <Articles />
       </Section>

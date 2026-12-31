@@ -1,8 +1,32 @@
 .Footer {
   background-color: var(--color-surface);
   margin: 0 -24px -24px -24px;
-  padding: 48px 48px 24px;
-  text-align: end;
+  padding: 36px 48px 24px;
+}
+
+.TopRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.Links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
+.Link {
+  color: var(--color-text-variant);
+  font-size: 13px;
+}
+
+.Link:hover {
+  color: var(--color-text);
+  text-decoration: underline;
 }
 
 .Login {
@@ -18,4 +42,16 @@
   text-align: center;
   color: var(--color-text-variant);
   margin-top: 24px;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .Footer {
+    padding: 28px 24px 20px;
+  }
+
+  .TopRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }

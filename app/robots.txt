@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /write
+
+Sitemap: https://www.hyuni.dev/sitemap.xml
