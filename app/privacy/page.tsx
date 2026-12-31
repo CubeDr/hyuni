@@ -21,7 +21,7 @@ const PRIVACY_MARKDOWN = `
 
 사이트는 서비스 운영을 위해 **Google AdSense** 광고를 사용할 수 있으며, 방문 기록 분석을 위해 **Google Analytics**를 사용합니다.
 
-* Google을 포함한 제3자 광고 사업자는 사용자의 이전 사이트 방문 기록을 기반으로 광고를 게재하기 위해 **쿠키(Cookie)**를 사용할 수 있습니다.
+* Google을 포함한 제3자 광고 사업자는 사용자의 이전 사이트 방문 기록을 기반으로 광고를 게재하기 위해 **쿠키**(Cookie)를 사용할 수 있습니다.
 * 사용자는 [Google 광고 설정](https://www.google.com/settings/ads)에서 맞춤형 광고를 해제하거나, 브라우저 설정에서 쿠키 저장을 거부할 수 있습니다.
 * Google이 파트너 사이트에서 데이터를 수집·활용하는 방식은 [Google 파트너 사이트 정책](https://policies.google.com/technologies/partner-sites) 및 [Google 개인정보처리방침](https://policies.google.com/privacy)에서 확인할 수 있습니다.
 
